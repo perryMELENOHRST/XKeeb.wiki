@@ -1,6 +1,9 @@
-# Welcome to the XKeeb wiki!
+### Welcome to the XKeeb Wiki!
 
-### What is Xkeeb?
-Xkeeb is a free chromiam basted extention that allows you to use your keybord and mouse in xbox live games and other services that use gamepads.
-this works by emulalting the a gamepad in the browser throw code
-
+## About XKeeb
+Xkeeb is a free and open-source browser extension that allows for keyboard and mouse input with Xbox Cloud Gaming. Features inlude:
+- Its free!
+- Rebindable keys
+- Sensitivity adjustment
+- Macros
+- Profiles
