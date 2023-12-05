@@ -1,6 +1,5 @@
 ## Prequisites
 - Chromium based browser, capable of installing plugins. (Chrome, brave, edge, etc)
-- Access to Xbox Cloud Gaming
 - Mouse and Keyboard
 
 ## Installation (For Chromium)
